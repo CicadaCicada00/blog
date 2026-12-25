@@ -1889,6 +1889,21 @@
       "date": "2025-06-09",
       "problem": "AVGPROBLEM",
       "accepted": false
+    },
+    "1414034748": {
+      "date": "2026-12-26",
+      "problem": "WHIPLASH",
+      "accepted": true
+    },
+    "1414033743": {
+      "date": "2026-12-26",
+      "problem": "WHIPLASH",
+      "accepted": false
+    },
+    "1413977484": {
+      "date": "2026-12-25",
+      "problem": "BADGEMAX",
+      "accepted": true
     }
   },
   "problemRatings": {
@@ -2044,7 +2059,9 @@
     "WGHTS": 697,
     "WOLFDOWN": 1022,
     "WTRMIXING": 694,
-    "XJUMP": 686
+    "XJUMP": 686,
+    "BADGEMAX": 1121,
+    "WHIPLASH": 1354
   },
   "nextBackfillPage": 51,
   "backfillDone": true
