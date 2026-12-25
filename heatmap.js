@@ -1,6 +1,7 @@
 /**
  * heatmap.js
- * Renders a minimal Bauhaus-styled combined Codeforces + CodeChef contribution heatmap.
+ * Renders a minimal Bauhaus-styled combined Codeforces + CodeChef contribution heatmap,
+ * accepted vs total submission stats, and separate rating distribution bar charts.
  */
 (function () {
     const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -37,19 +38,26 @@
         return 4;
     }
 
-    function computeStats(cfDaily, ccDaily, mode, todayUtc, startUtc) {
+    function pickCount(cfMap, ccMap, key, mode) {
+        const cf = cfMap[key] || 0;
+        const cc = ccMap[key] || 0;
+        return mode === "cf" ? cf : mode === "cc" ? cc : cf + cc;
+    }
+
+    function computeStats(cfDaily, ccDaily, cfAcc, ccAcc, mode, todayUtc, startUtc) {
         let total = 0;
+        let correct = 0;
         let activeDays = 0;
         let maxStreak = 0;
         let running = 0;
 
         for (let d = new Date(startUtc); d <= todayUtc; d = addDays(d, 1)) {
             const key = d.toISOString().slice(0, 10);
-            const cf = cfDaily[key] || 0;
-            const cc = ccDaily[key] || 0;
-            const val = mode === "cf" ? cf : mode === "cc" ? cc : cf + cc;
+            const val = pickCount(cfDaily, ccDaily, key, mode);
+            const acc = pickCount(cfAcc, ccAcc, key, mode);
 
             total += val;
+            correct += acc;
             if (val > 0) {
                 activeDays++;
                 running++;
@@ -59,25 +67,15 @@
             }
         }
 
-        // Current streak (counting backwards from today, or yesterday if 0 today)
         let currentStreak = 0;
         let cursor = new Date(todayUtc);
         const todayKey = cursor.toISOString().slice(0, 10);
-        const todayVal =
-            mode === "cf" ? (cfDaily[todayKey] || 0) :
-            mode === "cc" ? (ccDaily[todayKey] || 0) :
-            (cfDaily[todayKey] || 0) + (ccDaily[todayKey] || 0);
-
-        if (todayVal === 0) {
+        if (pickCount(cfDaily, ccDaily, todayKey, mode) === 0) {
             cursor = addDays(cursor, -1);
         }
         while (cursor >= startUtc) {
             const key = cursor.toISOString().slice(0, 10);
-            const val =
-                mode === "cf" ? (cfDaily[key] || 0) :
-                mode === "cc" ? (ccDaily[key] || 0) :
-                (cfDaily[key] || 0) + (ccDaily[key] || 0);
-            if (val > 0) {
+            if (pickCount(cfDaily, ccDaily, key, mode) > 0) {
                 currentStreak++;
                 cursor = addDays(cursor, -1);
             } else {
@@ -85,7 +83,49 @@
             }
         }
 
-        return { total, activeDays, maxStreak, currentStreak };
+        return { total, correct, activeDays, maxStreak, currentStreak };
+    }
+
+    function renderRatingChart(title, subtitle, dist, themeClass) {
+        const entries = Object.entries(dist || {});
+        if (!entries.length) {
+            return `
+                <div class="cp-chart-card ${themeClass}">
+                    <div class="cp-chart-head">
+                        <span class="cp-chart-title">${title}</span>
+                        <span class="cp-chart-sub">${subtitle}</span>
+                    </div>
+                    <p class="cp-chart-empty">No rating data yet.</p>
+                </div>
+            `;
+        }
+
+        const maxVal = Math.max(...entries.map(([, v]) => v), 1);
+
+        return `
+            <div class="cp-chart-card ${themeClass}">
+                <div class="cp-chart-head">
+                    <span class="cp-chart-title">${title}</span>
+                    <span class="cp-chart-sub">${subtitle}</span>
+                </div>
+                <div class="cp-bars" role="img" aria-label="${title} problem rating distribution">
+                    ${entries
+                        .map(([label, count]) => {
+                            const pct = Math.max(4, Math.round((count / maxVal) * 100));
+                            return `
+                                <div class="cp-bar-col" data-tip="${label}: ${count} solved">
+                                    <span class="cp-bar-val">${count}</span>
+                                    <div class="cp-bar-track">
+                                        <div class="cp-bar-fill" style="height:${pct}%"></div>
+                                    </div>
+                                    <span class="cp-bar-lbl">${label}</span>
+                                </div>
+                            `;
+                        })
+                        .join("")}
+                </div>
+            </div>
+        `;
     }
 
     function initHeatmap() {
@@ -122,14 +162,25 @@
             const ccMeta = data.platforms.codechef || {};
             const cfDaily = cfMeta.daily || {};
             const ccDaily = ccMeta.daily || {};
+            const cfAcc = cfMeta.dailyAccepted || {};
+            const ccAcc = ccMeta.dailyAccepted || {};
 
             const todayKey = toISTDateKey(new Date());
             const todayUtc = fromDateKey(todayKey);
-            // 52 full weeks + current week (Sunday-Saturday)
-            const endDayOfWeek = todayUtc.getUTCDay(); // 0=Sun..6=Sat
+            const endDayOfWeek = todayUtc.getUTCDay();
             const startUtc = addDays(todayUtc, -(52 * 7 + endDayOfWeek));
 
-            const stats = computeStats(cfDaily, ccDaily, mode, todayUtc, addDays(todayUtc, -364));
+            const stats = computeStats(cfDaily, ccDaily, cfAcc, ccAcc, mode, todayUtc, addDays(todayUtc, -364));
+
+            // All-time total vs correct submissions for the active filter
+            const allTimeSubs =
+                mode === "cf" ? (cfMeta.totalSubmissions || 0) :
+                mode === "cc" ? (ccMeta.totalSubmissions || 0) :
+                (cfMeta.totalSubmissions || 0) + (ccMeta.totalSubmissions || 0);
+            const allTimeAcc =
+                mode === "cf" ? (cfMeta.totalAccepted || 0) :
+                mode === "cc" ? (ccMeta.totalAccepted || 0) :
+                (cfMeta.totalAccepted || 0) + (ccMeta.totalAccepted || 0);
 
             const cfLink = cfMeta.url || "https://codeforces.com/profile/dragonfly_44";
             const ccLink = ccMeta.url || "https://www.codechef.com/users/dragonfly_44";
@@ -138,7 +189,6 @@
                 ? `CC ${ccMeta.rating}${ccMeta.stars ? ` &middot; ${ccMeta.stars}&#9733;` : ""}`
                 : "CC";
 
-            // Build week columns and month labels
             const weeks = [];
             const monthPositions = [];
             let lastMonth = -1;
@@ -151,8 +201,11 @@
                         const key = cur.toISOString().slice(0, 10);
                         const cf = cfDaily[key] || 0;
                         const cc = ccDaily[key] || 0;
+                        const cfOk = cfAcc[key] || 0;
+                        const ccOk = ccAcc[key] || 0;
                         const count = mode === "cf" ? cf : mode === "cc" ? cc : cf + cc;
-                        days.push({ date: new Date(cur), key, count, cf, cc });
+                        const okCount = mode === "cf" ? cfOk : mode === "cc" ? ccOk : cfOk + ccOk;
+                        days.push({ date: new Date(cur), key, count, okCount, cf, cc });
 
                         if (dow === 0) {
                             const m = cur.getUTCMonth();
@@ -169,12 +222,14 @@
                 weeks.push(days);
             }
 
-            // Avoid overlapping first month label if second month starts right at week 1
             if (monthPositions.length >= 2 && monthPositions[1].week - monthPositions[0].week < 3) {
                 monthPositions.shift();
             }
 
             const updatedDate = data.updatedAt ? data.updatedAt.slice(0, 10) : "";
+
+            const cfChartSub = `${cfMeta.solved || 0} solved &middot; ${cfMeta.totalAccepted || 0}/${cfMeta.totalSubmissions || 0} AC`;
+            const ccChartSub = `${ccMeta.solved || 0} solved &middot; ${ccMeta.totalAccepted || 0}/${ccMeta.totalSubmissions || 0} AC`;
 
             root.innerHTML = `
                 <div class="cp-head">
@@ -192,7 +247,8 @@
                         <button type="button" class="cp-tab ${mode === "cc" ? "active" : ""}" data-mode="cc">CodeChef</button>
                     </div>
                     <div class="cp-stats">
-                        <span><strong>${stats.total}</strong> submissions (1y)</span>
+                        <span><strong>${stats.total}</strong> submissions (<strong>${stats.correct}</strong> correct, 1y)</span>
+                        <span><strong>${allTimeSubs}</strong> all-time (<strong>${allTimeAcc}</strong> AC)</span>
                         <span><strong>${stats.activeDays}</strong> active days</span>
                         <span><strong>${stats.currentStreak}d</strong> streak</span>
                         <span><strong>${stats.maxStreak}d</strong> max</span>
@@ -225,11 +281,12 @@
                                                     if (!cell) return `<span class="cp-cell cp-empty"></span>`;
                                                     const lvl = getLevel(cell.count);
                                                     const noun = cell.count === 1 ? "submission" : "submissions";
+                                                    const accPart = cell.count > 0 ? ` · ${cell.okCount} correct` : "";
                                                     const detail =
                                                         mode === "all" && cell.count > 0
                                                             ? ` (CF: ${cell.cf}, CC: ${cell.cc})`
                                                             : "";
-                                                    const tip = `${formatDateLabel(cell.date)}: ${cell.count} ${noun}${detail}`;
+                                                    const tip = `${formatDateLabel(cell.date)}: ${cell.count} ${noun}${accPart}${detail}`;
                                                     return `<span class="cp-cell cp-l${lvl}" data-tip="${tip}"></span>`;
                                                 })
                                                 .join("")}</div>`
@@ -252,6 +309,11 @@
                         <span>More</span>
                     </div>
                 </div>
+
+                <div class="cp-charts">
+                    ${renderRatingChart("Codeforces · Rating Distribution", cfChartSub, cfMeta.ratingDist, "cp-chart-cf")}
+                    ${renderRatingChart("CodeChef · Rating Distribution", ccChartSub, ccMeta.ratingDist, "cp-chart-cc")}
+                </div>
             `;
 
             root.querySelectorAll(".cp-tab").forEach((btn) => {
@@ -262,16 +324,16 @@
                 });
             });
 
-            root.querySelectorAll(".cp-cell[data-tip]").forEach((cell) => {
-                cell.addEventListener("mouseenter", (e) => showTooltip(e, cell.dataset.tip));
-                cell.addEventListener("mouseleave", hideTooltip);
-                cell.addEventListener("click", (e) => showTooltip(e, cell.dataset.tip));
+            root.querySelectorAll("[data-tip]").forEach((el) => {
+                el.addEventListener("mouseenter", (e) => showTooltip(e, el.dataset.tip));
+                el.addEventListener("mouseleave", hideTooltip);
+                el.addEventListener("click", (e) => showTooltip(e, el.dataset.tip));
             });
         }
 
         render();
 
-        // Optional live Codeforces refresh when hosted over HTTP(S)
+        // Live Codeforces refresh when served over HTTP(S)
         if (window.location.protocol.startsWith("http") && data.platforms.codeforces?.handle) {
             const handle = encodeURIComponent(data.platforms.codeforces.handle);
             fetch(`https://codeforces.com/api/user.status?handle=${handle}`)
@@ -279,12 +341,38 @@
                 .then((res) => {
                     if (!res || res.status !== "OK" || !Array.isArray(res.result)) return;
                     const fresh = {};
+                    const freshAcc = {};
+                    const solvedMap = {};
+                    let accTotal = 0;
+
                     for (const sub of res.result) {
                         if (!sub.creationTimeSeconds) continue;
                         const key = toISTDateKey(new Date(sub.creationTimeSeconds * 1000));
                         fresh[key] = (fresh[key] || 0) + 1;
+                        if (sub.verdict === "OK") {
+                            freshAcc[key] = (freshAcc[key] || 0) + 1;
+                            accTotal++;
+                            const p = sub.problem || {};
+                            const pid = `${p.contestId || ""}${p.index || ""}:${p.name || ""}`;
+                            if (!(pid in solvedMap)) solvedMap[pid] = p.rating ?? null;
+                        }
                     }
+
+                    const dist = {};
+                    Object.values(solvedMap).forEach((r) => {
+                        if (r != null) dist[String(r)] = (dist[String(r)] || 0) + 1;
+                    });
+                    const sortedDist = {};
+                    Object.keys(dist)
+                        .sort((a, b) => Number(a) - Number(b))
+                        .forEach((k) => { sortedDist[k] = dist[k]; });
+
                     data.platforms.codeforces.daily = fresh;
+                    data.platforms.codeforces.dailyAccepted = freshAcc;
+                    data.platforms.codeforces.totalSubmissions = res.result.length;
+                    data.platforms.codeforces.totalAccepted = accTotal;
+                    data.platforms.codeforces.solved = Object.keys(solvedMap).length;
+                    data.platforms.codeforces.ratingDist = sortedDist;
                     data.updatedAt = toISTDateKey(new Date());
                     render();
                 })

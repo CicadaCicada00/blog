@@ -446,3 +446,125 @@ footer {
     opacity: 0;
     transition: opacity 0.1s;
 }
+
+
+/* --- Separate Rating Distribution Charts --- */
+.cp-charts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.cp-chart-card {
+    border: 2px solid var(--ink);
+    background: #fafafa;
+    padding: 12px 14px;
+    box-shadow: 3px 3px 0 var(--ink);
+    min-width: 0;
+}
+
+.cp-chart-cf {
+    border-top: 5px solid var(--blue);
+}
+
+.cp-chart-cc {
+    border-top: 5px solid var(--yellow);
+}
+
+.cp-chart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.cp-chart-title {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--ink);
+}
+
+.cp-chart-sub {
+    font-size: 11px;
+    font-weight: 600;
+    color: #555;
+}
+
+.cp-bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 120px;
+    padding-top: 16px;
+    overflow-x: auto;
+}
+
+.cp-bar-col {
+    flex: 1 1 0;
+    min-width: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    cursor: pointer;
+}
+
+.cp-bar-val {
+    font-size: 9px;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1;
+    margin-bottom: 3px;
+}
+
+.cp-bar-track {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    border-bottom: 2px solid var(--ink);
+}
+
+.cp-bar-fill {
+    width: 100%;
+    border: 1px solid var(--ink);
+    border-bottom: none;
+    box-sizing: border-box;
+    transition: opacity 0.1s;
+}
+
+.cp-chart-cf .cp-bar-fill {
+    background: var(--blue);
+}
+
+.cp-chart-cc .cp-bar-fill {
+    background: var(--yellow);
+}
+
+.cp-bar-col:hover .cp-bar-fill {
+    opacity: 0.8;
+}
+
+.cp-bar-lbl {
+    font-size: 9px;
+    font-weight: 600;
+    color: #555;
+    margin-top: 4px;
+    white-space: nowrap;
+}
+
+.cp-chart-empty {
+    font-size: 12px;
+    color: #666;
+    margin: 12px 0;
+}
+
+@media (max-width: 680px) {
+    .cp-charts {
+        grid-template-columns: 1fr;
+    }
+}

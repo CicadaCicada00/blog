@@ -28,13 +28,13 @@ jobs:
 
       - name: Commit and deploy if updated
         run: |
-          if git diff --quiet heatmap-data.js; then
+          if git diff --quiet heatmap-data.js cc-cache.json; then
             echo "No heatmap changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add heatmap-data.js
+          git add heatmap-data.js cc-cache.json
           git commit -m "chore: update CP heatmap data"
           git push origin main
           git push origin main:gh-pages

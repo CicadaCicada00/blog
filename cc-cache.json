@@ -1,0 +1,2051 @@
+{
+  "submissions": {
+    "1413857236": {
+      "date": "2026-12-25",
+      "problem": "ERASEBLOCKS",
+      "accepted": true
+    },
+    "1413304715": {
+      "date": "2026-12-24",
+      "problem": "CARDREINS",
+      "accepted": true
+    },
+    "1413196662": {
+      "date": "2026-12-23",
+      "problem": "ERASEBLOCKS",
+      "accepted": true
+    },
+    "1413170111": {
+      "date": "2026-12-23",
+      "problem": "CARDREINS",
+      "accepted": true
+    },
+    "1413133922": {
+      "date": "2026-12-23",
+      "problem": "BROKENKEYS",
+      "accepted": true
+    },
+    "1413107932": {
+      "date": "2026-12-23",
+      "problem": "SUMOFDIST",
+      "accepted": true
+    },
+    "1413091057": {
+      "date": "2026-12-23",
+      "problem": "SHOOTSTREAK",
+      "accepted": true
+    },
+    "1413089255": {
+      "date": "2026-12-23",
+      "problem": "SHOOTSTREAK",
+      "accepted": false
+    },
+    "1408035367": {
+      "date": "2026-12-11",
+      "problem": "EXPLOSIVES",
+      "accepted": true
+    },
+    "1407896012": {
+      "date": "2026-12-11",
+      "problem": "CAKEQUEUE",
+      "accepted": true
+    },
+    "1407895702": {
+      "date": "2026-12-11",
+      "problem": "MARBLECOLL",
+      "accepted": true
+    },
+    "1407895064": {
+      "date": "2026-12-11",
+      "problem": "MUSEUMTICKET",
+      "accepted": true
+    },
+    "1404438489": {
+      "date": "2026-12-03",
+      "problem": "GCDDUEL",
+      "accepted": true
+    },
+    "1404438483": {
+      "date": "2026-12-03",
+      "problem": "GCDDUEL",
+      "accepted": false
+    },
+    "1404352167": {
+      "date": "2026-12-02",
+      "problem": "GCDDUEL",
+      "accepted": true
+    },
+    "1404351683": {
+      "date": "2026-12-02",
+      "problem": "GCDDUEL",
+      "accepted": true
+    },
+    "1404288733": {
+      "date": "2026-12-02",
+      "problem": "DOMSWAP",
+      "accepted": true
+    },
+    "1404286757": {
+      "date": "2026-12-02",
+      "problem": "DOMSWAP",
+      "accepted": false
+    },
+    "1404283616": {
+      "date": "2026-12-02",
+      "problem": "DOMSWAP",
+      "accepted": false
+    },
+    "1404245688": {
+      "date": "2026-12-02",
+      "problem": "STRONGPWD",
+      "accepted": true
+    },
+    "1404239588": {
+      "date": "2026-12-02",
+      "problem": "HOSTLAMPS",
+      "accepted": true
+    },
+    "1389854034": {
+      "date": "2026-11-11",
+      "problem": "SHOPS2",
+      "accepted": true
+    },
+    "1389806979": {
+      "date": "2026-11-11",
+      "problem": "MIRRORSWAP",
+      "accepted": false
+    },
+    "1389761580": {
+      "date": "2026-11-11",
+      "problem": "STONEMOV",
+      "accepted": true
+    },
+    "1389704616": {
+      "date": "2026-11-11",
+      "problem": "ROT4",
+      "accepted": true
+    },
+    "1389703432": {
+      "date": "2026-11-11",
+      "problem": "ROT4",
+      "accepted": false
+    },
+    "1389703044": {
+      "date": "2026-11-11",
+      "problem": "ROT4",
+      "accepted": false
+    },
+    "1389697563": {
+      "date": "2026-11-11",
+      "problem": "ROT4",
+      "accepted": false
+    },
+    "1386812166": {
+      "date": "2026-11-04",
+      "problem": "COPYCAT",
+      "accepted": true
+    },
+    "1386795762": {
+      "date": "2026-11-04",
+      "problem": "COPYCAT",
+      "accepted": false
+    },
+    "1386781392": {
+      "date": "2026-11-04",
+      "problem": "ALRMALRT",
+      "accepted": true
+    },
+    "1386760489": {
+      "date": "2026-11-04",
+      "problem": "MINRECT",
+      "accepted": true
+    },
+    "1386755816": {
+      "date": "2026-11-04",
+      "problem": "MINRECT",
+      "accepted": false
+    },
+    "1368098653": {
+      "date": "2026-10-02",
+      "problem": "SHUFFLEEZ",
+      "accepted": true
+    },
+    "1368072633": {
+      "date": "2026-10-02",
+      "problem": "MEXGAME1",
+      "accepted": true
+    },
+    "1368070851": {
+      "date": "2026-10-02",
+      "problem": "MEXGAME1",
+      "accepted": false
+    },
+    "1367962715": {
+      "date": "2026-10-02",
+      "problem": "STAIRCASE7",
+      "accepted": true
+    },
+    "1367962312": {
+      "date": "2026-10-02",
+      "problem": "STAIRCASE7",
+      "accepted": false
+    },
+    "1367956501": {
+      "date": "2026-10-02",
+      "problem": "SEATING7",
+      "accepted": true
+    },
+    "1367916372": {
+      "date": "2026-10-02",
+      "problem": "MKSMT",
+      "accepted": true
+    },
+    "1367909793": {
+      "date": "2026-10-02",
+      "problem": "MKSMT",
+      "accepted": false
+    },
+    "1367908880": {
+      "date": "2026-10-02",
+      "problem": "MKSMT",
+      "accepted": false
+    },
+    "1367123977": {
+      "date": "2026-10-01",
+      "problem": "FALLPR",
+      "accepted": true
+    },
+    "1367122612": {
+      "date": "2026-10-01",
+      "problem": "FALLPR",
+      "accepted": false
+    },
+    "1367122337": {
+      "date": "2026-10-01",
+      "problem": "FALLPR",
+      "accepted": false
+    },
+    "1367122168": {
+      "date": "2026-10-01",
+      "problem": "FALLPR",
+      "accepted": false
+    },
+    "1367122111": {
+      "date": "2026-10-01",
+      "problem": "FALLPR",
+      "accepted": false
+    },
+    "1367120742": {
+      "date": "2026-10-01",
+      "problem": "LITUP",
+      "accepted": true
+    },
+    "1367120624": {
+      "date": "2026-10-01",
+      "problem": "LITUP",
+      "accepted": false
+    },
+    "1367120590": {
+      "date": "2026-10-01",
+      "problem": "LITUP",
+      "accepted": false
+    },
+    "1367117738": {
+      "date": "2026-10-01",
+      "problem": "LITUP",
+      "accepted": false
+    },
+    "1367117696": {
+      "date": "2026-10-01",
+      "problem": "LITUP",
+      "accepted": false
+    },
+    "1252811679": {
+      "date": "2026-03-25",
+      "problem": "PRSUGM",
+      "accepted": false
+    },
+    "1252809173": {
+      "date": "2026-03-25",
+      "problem": "PRSUGM",
+      "accepted": false
+    },
+    "1252799301": {
+      "date": "2026-03-25",
+      "problem": "PRSUGM",
+      "accepted": false
+    },
+    "1252767088": {
+      "date": "2026-03-25",
+      "problem": "SUPSKIP",
+      "accepted": true
+    },
+    "1252765171": {
+      "date": "2026-03-25",
+      "problem": "SUPSKIP",
+      "accepted": false
+    },
+    "1252763456": {
+      "date": "2026-03-25",
+      "problem": "SUPSKIP",
+      "accepted": false
+    },
+    "1252761854": {
+      "date": "2026-03-25",
+      "problem": "SUPSKIP",
+      "accepted": false
+    },
+    "1252733366": {
+      "date": "2026-03-25",
+      "problem": "RESETZ",
+      "accepted": true
+    },
+    "1252725283": {
+      "date": "2026-03-25",
+      "problem": "RESETZ",
+      "accepted": false
+    },
+    "1252703993": {
+      "date": "2026-03-25",
+      "problem": "DBDISC",
+      "accepted": true
+    },
+    "1252671989": {
+      "date": "2026-03-25",
+      "problem": "NO25PLS",
+      "accepted": true
+    },
+    "1250666958": {
+      "date": "2026-03-18",
+      "problem": "ATOB1",
+      "accepted": false
+    },
+    "1250628364": {
+      "date": "2026-03-18",
+      "problem": "SUMTWOMAX",
+      "accepted": true
+    },
+    "1250612764": {
+      "date": "2026-03-18",
+      "problem": "SUMTWOMAX",
+      "accepted": false
+    },
+    "1250611782": {
+      "date": "2026-03-18",
+      "problem": "SUMTWOMAX",
+      "accepted": false
+    },
+    "1250579146": {
+      "date": "2026-03-18",
+      "problem": "SETSK",
+      "accepted": true
+    },
+    "1250552883": {
+      "date": "2026-03-18",
+      "problem": "SETSK",
+      "accepted": false
+    },
+    "1250548650": {
+      "date": "2026-03-18",
+      "problem": "SETSK",
+      "accepted": false
+    },
+    "1250517593": {
+      "date": "2026-03-18",
+      "problem": "RESELL",
+      "accepted": true
+    },
+    "1250511821": {
+      "date": "2026-03-18",
+      "problem": "RESELL",
+      "accepted": false
+    },
+    "1250499951": {
+      "date": "2026-03-18",
+      "problem": "PASSEXAMS",
+      "accepted": true
+    },
+    "1231565135": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": true
+    },
+    "1231557893": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231557534": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231551575": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231547203": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231534972": {
+      "date": "2026-02-04",
+      "problem": "AABBCCDD",
+      "accepted": true
+    },
+    "1231514006": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231513167": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231510271": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231509448": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231503929": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231501919": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231490449": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231489144": {
+      "date": "2026-02-04",
+      "problem": "ADC",
+      "accepted": false
+    },
+    "1231456565": {
+      "date": "2026-02-04",
+      "problem": "ACMDT",
+      "accepted": true
+    },
+    "1231454510": {
+      "date": "2026-02-04",
+      "problem": "ACMDT",
+      "accepted": true
+    },
+    "1231426115": {
+      "date": "2026-02-04",
+      "problem": "STREAK",
+      "accepted": true
+    },
+    "1231424278": {
+      "date": "2026-02-04",
+      "problem": "STREAK",
+      "accepted": true
+    },
+    "1231418347": {
+      "date": "2026-02-04",
+      "problem": "STREAK",
+      "accepted": true
+    },
+    "1209620169": {
+      "date": "2025-11-19",
+      "problem": "MEANDIFF",
+      "accepted": true
+    },
+    "1209604222": {
+      "date": "2025-11-19",
+      "problem": "MEANDIFF",
+      "accepted": false
+    },
+    "1209603030": {
+      "date": "2025-11-19",
+      "problem": "MEANDIFF",
+      "accepted": false
+    },
+    "1209601399": {
+      "date": "2025-11-19",
+      "problem": "MEANDIFF",
+      "accepted": false
+    },
+    "1209600995": {
+      "date": "2025-11-19",
+      "problem": "MEANDIFF",
+      "accepted": false
+    },
+    "1209600227": {
+      "date": "2025-11-19",
+      "problem": "MEANDIFF",
+      "accepted": false
+    },
+    "1209598070": {
+      "date": "2025-11-19",
+      "problem": "MEANDIFF",
+      "accepted": false
+    },
+    "1209578987": {
+      "date": "2025-11-19",
+      "problem": "MEANDIFF",
+      "accepted": false
+    },
+    "1209576111": {
+      "date": "2025-11-19",
+      "problem": "MEANDIFF",
+      "accepted": false
+    },
+    "1209539014": {
+      "date": "2025-11-19",
+      "problem": "SEPX",
+      "accepted": true
+    },
+    "1209536666": {
+      "date": "2025-11-19",
+      "problem": "SEPX",
+      "accepted": false
+    },
+    "1209522083": {
+      "date": "2025-11-19",
+      "problem": "NO4S",
+      "accepted": true
+    },
+    "1209516331": {
+      "date": "2025-11-19",
+      "problem": "NO4S",
+      "accepted": false
+    },
+    "1209511646": {
+      "date": "2025-11-19",
+      "problem": "EXMLF1",
+      "accepted": true
+    },
+    "1209505131": {
+      "date": "2025-11-19",
+      "problem": "EXUNPIZZA",
+      "accepted": true
+    },
+    "1208574993": {
+      "date": "2025-11-16",
+      "problem": "IRSTXOR",
+      "accepted": false
+    },
+    "1208573176": {
+      "date": "2025-11-16",
+      "problem": "IRSTXOR",
+      "accepted": false
+    },
+    "1208571328": {
+      "date": "2025-11-16",
+      "problem": "IRSTXOR",
+      "accepted": false
+    },
+    "1208569932": {
+      "date": "2025-11-16",
+      "problem": "IRSTXOR",
+      "accepted": false
+    },
+    "1208569483": {
+      "date": "2025-11-16",
+      "problem": "CO92SUBW",
+      "accepted": true
+    },
+    "1208567486": {
+      "date": "2025-11-16",
+      "problem": "GCDSUBARRAYS",
+      "accepted": true
+    },
+    "1208567285": {
+      "date": "2025-11-16",
+      "problem": "GCDSUBARRAYS",
+      "accepted": false
+    },
+    "1208337559": {
+      "date": "2025-11-15",
+      "problem": "N1VALUES",
+      "accepted": true
+    },
+    "1208337103": {
+      "date": "2025-11-15",
+      "problem": "N1VALUES",
+      "accepted": false
+    },
+    "1208303543": {
+      "date": "2025-11-15",
+      "problem": "CO92SUBW",
+      "accepted": true
+    },
+    "1208252801": {
+      "date": "2025-11-15",
+      "problem": "IRSTXOR",
+      "accepted": false
+    },
+    "1208252711": {
+      "date": "2025-11-15",
+      "problem": "IRSTXOR",
+      "accepted": false
+    },
+    "1208252587": {
+      "date": "2025-11-15",
+      "problem": "IRSTXOR",
+      "accepted": false
+    },
+    "1208252483": {
+      "date": "2025-11-15",
+      "problem": "IRSTXOR",
+      "accepted": false
+    },
+    "1208250760": {
+      "date": "2025-11-15",
+      "problem": "CHEFODD",
+      "accepted": true
+    },
+    "1208250140": {
+      "date": "2025-11-15",
+      "problem": "CHEFODD",
+      "accepted": false
+    },
+    "1208250083": {
+      "date": "2025-11-15",
+      "problem": "CHEFODD",
+      "accepted": false
+    },
+    "1208249964": {
+      "date": "2025-11-15",
+      "problem": "CHEFODD",
+      "accepted": false
+    },
+    "1208232658": {
+      "date": "2025-11-15",
+      "problem": "ALTERNATEDIV",
+      "accepted": true
+    },
+    "1208228898": {
+      "date": "2025-11-15",
+      "problem": "ONOZ",
+      "accepted": true
+    },
+    "1208227680": {
+      "date": "2025-11-15",
+      "problem": "ONOZ",
+      "accepted": false
+    },
+    "1208227626": {
+      "date": "2025-11-15",
+      "problem": "ONOZ",
+      "accepted": false
+    },
+    "1208225110": {
+      "date": "2025-11-15",
+      "problem": "ONOZ",
+      "accepted": false
+    },
+    "1208224848": {
+      "date": "2025-11-15",
+      "problem": "ONOZ",
+      "accepted": false
+    },
+    "1208207907": {
+      "date": "2025-11-15",
+      "problem": "VEGETA",
+      "accepted": true
+    },
+    "1208077625": {
+      "date": "2025-11-14",
+      "problem": "CHEFFED",
+      "accepted": true
+    },
+    "1207418248": {
+      "date": "2025-11-12",
+      "problem": "P7BAR",
+      "accepted": true
+    },
+    "1207417555": {
+      "date": "2025-11-12",
+      "problem": "P5BAR",
+      "accepted": false
+    },
+    "1207408872": {
+      "date": "2025-11-12",
+      "problem": "P7BAR",
+      "accepted": false
+    },
+    "1207406977": {
+      "date": "2025-11-12",
+      "problem": "P7BAR",
+      "accepted": false
+    },
+    "1207405205": {
+      "date": "2025-11-12",
+      "problem": "P7BAR",
+      "accepted": false
+    },
+    "1207401142": {
+      "date": "2025-11-12",
+      "problem": "P7BAR",
+      "accepted": false
+    },
+    "1207283237": {
+      "date": "2025-11-12",
+      "problem": "P4BAR",
+      "accepted": true
+    },
+    "1207276022": {
+      "date": "2025-11-12",
+      "problem": "P4BAR",
+      "accepted": false
+    },
+    "1207249558": {
+      "date": "2025-11-12",
+      "problem": "P3BAR",
+      "accepted": true
+    },
+    "1207243942": {
+      "date": "2025-11-12",
+      "problem": "P3BAR",
+      "accepted": false
+    },
+    "1207242647": {
+      "date": "2025-11-12",
+      "problem": "P3BAR",
+      "accepted": false
+    },
+    "1207211261": {
+      "date": "2025-11-12",
+      "problem": "P2BAR",
+      "accepted": true
+    },
+    "1207206327": {
+      "date": "2025-11-12",
+      "problem": "P1BAR",
+      "accepted": true
+    },
+    "1207201679": {
+      "date": "2025-11-12",
+      "problem": "MAXAGRY",
+      "accepted": false
+    },
+    "1207082014": {
+      "date": "2025-11-12",
+      "problem": "MGCSET",
+      "accepted": true
+    },
+    "1206485054": {
+      "date": "2025-11-10",
+      "problem": "APPROX2",
+      "accepted": true
+    },
+    "1206483857": {
+      "date": "2025-11-10",
+      "problem": "APPROX2",
+      "accepted": false
+    },
+    "1206483379": {
+      "date": "2025-11-10",
+      "problem": "APPROX2",
+      "accepted": false
+    },
+    "1206469745": {
+      "date": "2025-11-10",
+      "problem": "MKGPLNKS",
+      "accepted": true
+    },
+    "1206469219": {
+      "date": "2025-11-10",
+      "problem": "MKGPLNKS",
+      "accepted": false
+    },
+    "1206467229": {
+      "date": "2025-11-10",
+      "problem": "MKGPLNKS",
+      "accepted": false
+    },
+    "1206457704": {
+      "date": "2025-11-10",
+      "problem": "CHEFADV",
+      "accepted": false
+    },
+    "1206457177": {
+      "date": "2025-11-10",
+      "problem": "CHEFADV",
+      "accepted": false
+    },
+    "1206416060": {
+      "date": "2025-11-10",
+      "problem": "SOD3",
+      "accepted": false
+    },
+    "1206415037": {
+      "date": "2025-11-10",
+      "problem": "SOD3",
+      "accepted": false
+    },
+    "1206413689": {
+      "date": "2025-11-10",
+      "problem": "SOD3",
+      "accepted": false
+    },
+    "1206413065": {
+      "date": "2025-11-10",
+      "problem": "SOD3",
+      "accepted": false
+    },
+    "1206407228": {
+      "date": "2025-11-10",
+      "problem": "SMOKE",
+      "accepted": true
+    },
+    "1206405488": {
+      "date": "2025-11-10",
+      "problem": "SMOKE",
+      "accepted": false
+    },
+    "1206393027": {
+      "date": "2025-11-10",
+      "problem": "FLAGS",
+      "accepted": true
+    },
+    "1206392953": {
+      "date": "2025-11-10",
+      "problem": "FLAGS",
+      "accepted": false
+    },
+    "1206392560": {
+      "date": "2025-11-10",
+      "problem": "FLAGS",
+      "accepted": false
+    },
+    "1206371435": {
+      "date": "2025-11-10",
+      "problem": "MAKEARRAYODD",
+      "accepted": true
+    },
+    "1206368195": {
+      "date": "2025-11-10",
+      "problem": "MAKEARRAYODD",
+      "accepted": false
+    },
+    "1206180958": {
+      "date": "2025-11-09",
+      "problem": "CHCOINSG",
+      "accepted": true
+    },
+    "1206131167": {
+      "date": "2025-11-09",
+      "problem": "CHCOINSG",
+      "accepted": false
+    },
+    "1206115377": {
+      "date": "2025-11-09",
+      "problem": "CHEFDINE",
+      "accepted": true
+    },
+    "1206114730": {
+      "date": "2025-11-09",
+      "problem": "CHEFDINE",
+      "accepted": false
+    },
+    "1206080035": {
+      "date": "2025-11-09",
+      "problem": "PERMXORITY",
+      "accepted": true
+    },
+    "1206064522": {
+      "date": "2025-11-09",
+      "problem": "REMOVECARDS",
+      "accepted": true
+    },
+    "1206064297": {
+      "date": "2025-11-09",
+      "problem": "REMOVECARDS",
+      "accepted": false
+    },
+    "1205868752": {
+      "date": "2025-11-08",
+      "problem": "UNQEQ",
+      "accepted": true
+    },
+    "1205851783": {
+      "date": "2025-11-08",
+      "problem": "PLPROCESS",
+      "accepted": true
+    },
+    "1205851578": {
+      "date": "2025-11-08",
+      "problem": "PLPROCESS",
+      "accepted": true
+    },
+    "1205851464": {
+      "date": "2025-11-08",
+      "problem": "PLPROCESS",
+      "accepted": false
+    },
+    "1205851312": {
+      "date": "2025-11-08",
+      "problem": "PLPROCESS",
+      "accepted": false
+    },
+    "1205851248": {
+      "date": "2025-11-08",
+      "problem": "PLPROCESS",
+      "accepted": false
+    },
+    "1205850995": {
+      "date": "2025-11-08",
+      "problem": "PLPROCESS",
+      "accepted": false
+    },
+    "1205849416": {
+      "date": "2025-11-08",
+      "problem": "PLPROCESS",
+      "accepted": false
+    },
+    "1205848785": {
+      "date": "2025-11-08",
+      "problem": "PLPROCESS",
+      "accepted": false
+    },
+    "1205848085": {
+      "date": "2025-11-08",
+      "problem": "PLPROCESS",
+      "accepted": false
+    },
+    "1205837244": {
+      "date": "2025-11-08",
+      "problem": "AVGARR",
+      "accepted": true
+    },
+    "1205836322": {
+      "date": "2025-11-08",
+      "problem": "AVGARR",
+      "accepted": false
+    },
+    "1205834746": {
+      "date": "2025-11-08",
+      "problem": "AVGARR",
+      "accepted": false
+    },
+    "1205834497": {
+      "date": "2025-11-08",
+      "problem": "AVGARR",
+      "accepted": false
+    },
+    "1205832542": {
+      "date": "2025-11-08",
+      "problem": "AVGARR",
+      "accepted": false
+    },
+    "1205822071": {
+      "date": "2025-11-08",
+      "problem": "DECREM",
+      "accepted": true
+    },
+    "1205821001": {
+      "date": "2025-11-08",
+      "problem": "DECREM",
+      "accepted": false
+    },
+    "1205820720": {
+      "date": "2025-11-08",
+      "problem": "DECREM",
+      "accepted": false
+    },
+    "1205820320": {
+      "date": "2025-11-08",
+      "problem": "DECREM",
+      "accepted": false
+    },
+    "1205816313": {
+      "date": "2025-11-08",
+      "problem": "PLAYFIT",
+      "accepted": true
+    },
+    "1205569846": {
+      "date": "2025-11-07",
+      "problem": "PLAYFIT",
+      "accepted": false
+    },
+    "1205569771": {
+      "date": "2025-11-07",
+      "problem": "PLAYFIT",
+      "accepted": false
+    },
+    "1205569220": {
+      "date": "2025-11-07",
+      "problem": "PLAYFIT",
+      "accepted": false
+    },
+    "1205568633": {
+      "date": "2025-11-07",
+      "problem": "PLAYFIT",
+      "accepted": false
+    },
+    "1205565186": {
+      "date": "2025-11-07",
+      "problem": "PLAYFIT",
+      "accepted": false
+    },
+    "1205558861": {
+      "date": "2025-11-07",
+      "problem": "REMELEM",
+      "accepted": true
+    },
+    "1205558643": {
+      "date": "2025-11-07",
+      "problem": "REMELEM",
+      "accepted": false
+    },
+    "1205556189": {
+      "date": "2025-11-07",
+      "problem": "STRAME",
+      "accepted": true
+    },
+    "1205514140": {
+      "date": "2025-11-07",
+      "problem": "STRAME",
+      "accepted": false
+    },
+    "1205512997": {
+      "date": "2025-11-07",
+      "problem": "STRAME",
+      "accepted": false
+    },
+    "1205509073": {
+      "date": "2025-11-07",
+      "problem": "STRAME",
+      "accepted": false
+    },
+    "1205508888": {
+      "date": "2025-11-07",
+      "problem": "STRAME",
+      "accepted": false
+    },
+    "1205499898": {
+      "date": "2025-11-07",
+      "problem": "PMA",
+      "accepted": true
+    },
+    "1205496745": {
+      "date": "2025-11-07",
+      "problem": "PMA",
+      "accepted": false
+    },
+    "1205494287": {
+      "date": "2025-11-07",
+      "problem": "PMA",
+      "accepted": false
+    },
+    "1205493340": {
+      "date": "2025-11-07",
+      "problem": "PMA",
+      "accepted": false
+    },
+    "1205492893": {
+      "date": "2025-11-07",
+      "problem": "PMA",
+      "accepted": false
+    },
+    "1204930488": {
+      "date": "2025-11-05",
+      "problem": "NODOUB",
+      "accepted": false
+    },
+    "1204927429": {
+      "date": "2025-11-05",
+      "problem": "NODOUB",
+      "accepted": false
+    },
+    "1204921040": {
+      "date": "2025-11-05",
+      "problem": "NODOUB",
+      "accepted": false
+    },
+    "1204911424": {
+      "date": "2025-11-05",
+      "problem": "NODOUB",
+      "accepted": false
+    },
+    "1204897003": {
+      "date": "2025-11-05",
+      "problem": "NODOUB",
+      "accepted": false
+    },
+    "1204895084": {
+      "date": "2025-11-05",
+      "problem": "NODOUB",
+      "accepted": false
+    },
+    "1204886751": {
+      "date": "2025-11-05",
+      "problem": "NODOUB",
+      "accepted": false
+    },
+    "1204883437": {
+      "date": "2025-11-05",
+      "problem": "NODOUB",
+      "accepted": false
+    },
+    "1204869973": {
+      "date": "2025-11-05",
+      "problem": "NODOUB",
+      "accepted": false
+    },
+    "1204798330": {
+      "date": "2025-11-05",
+      "problem": "WOLFDOWN",
+      "accepted": true
+    },
+    "1204770666": {
+      "date": "2025-11-05",
+      "problem": "FUELCHK",
+      "accepted": true
+    },
+    "1204769217": {
+      "date": "2025-11-05",
+      "problem": "CHRBUY",
+      "accepted": true
+    },
+    "1204750062": {
+      "date": "2025-11-05",
+      "problem": "FUELCHK",
+      "accepted": true
+    },
+    "1200832822": {
+      "date": "2025-10-22",
+      "problem": "P4209",
+      "accepted": false
+    },
+    "1200830232": {
+      "date": "2025-10-22",
+      "problem": "P4209",
+      "accepted": false
+    },
+    "1200829176": {
+      "date": "2025-10-22",
+      "problem": "P4209",
+      "accepted": false
+    },
+    "1200805869": {
+      "date": "2025-10-22",
+      "problem": "P6209E",
+      "accepted": false
+    },
+    "1200793248": {
+      "date": "2025-10-22",
+      "problem": "P4209",
+      "accepted": false
+    },
+    "1200724173": {
+      "date": "2025-10-22",
+      "problem": "P6209E",
+      "accepted": false
+    },
+    "1200720095": {
+      "date": "2025-10-22",
+      "problem": "P6209E",
+      "accepted": false
+    },
+    "1200695894": {
+      "date": "2025-10-22",
+      "problem": "P3209",
+      "accepted": true
+    },
+    "1200653242": {
+      "date": "2025-10-22",
+      "problem": "P2209",
+      "accepted": true
+    },
+    "1200640408": {
+      "date": "2025-10-22",
+      "problem": "P1209",
+      "accepted": true
+    },
+    "1167269551": {
+      "date": "2025-06-19",
+      "problem": "WATERCOOLER2",
+      "accepted": true
+    },
+    "1167269141": {
+      "date": "2025-06-19",
+      "problem": "WATERCOOLER2",
+      "accepted": false
+    },
+    "1167254551": {
+      "date": "2025-06-19",
+      "problem": "PRB01",
+      "accepted": true
+    },
+    "1167253206": {
+      "date": "2025-06-19",
+      "problem": "PRB01",
+      "accepted": false
+    },
+    "1167253165": {
+      "date": "2025-06-19",
+      "problem": "PRB01",
+      "accepted": false
+    },
+    "1167253090": {
+      "date": "2025-06-19",
+      "problem": "PRB01",
+      "accepted": false
+    },
+    "1167252968": {
+      "date": "2025-06-19",
+      "problem": "PRB01",
+      "accepted": false
+    },
+    "1167252739": {
+      "date": "2025-06-19",
+      "problem": "PRB01",
+      "accepted": false
+    },
+    "1167252541": {
+      "date": "2025-06-19",
+      "problem": "PRB01",
+      "accepted": false
+    },
+    "1167247386": {
+      "date": "2025-06-19",
+      "problem": "RECENTCONT",
+      "accepted": true
+    },
+    "1167210025": {
+      "date": "2025-06-19",
+      "problem": "DPOLY",
+      "accepted": true
+    },
+    "1167209886": {
+      "date": "2025-06-19",
+      "problem": "DPOLY",
+      "accepted": true
+    },
+    "1167206317": {
+      "date": "2025-06-19",
+      "problem": "DPOLY",
+      "accepted": true
+    },
+    "1167114604": {
+      "date": "2025-06-19",
+      "problem": "DICEGAME2",
+      "accepted": true
+    },
+    "1167113208": {
+      "date": "2025-06-19",
+      "problem": "BIN_BAT",
+      "accepted": true
+    },
+    "1167105949": {
+      "date": "2025-06-18",
+      "problem": "MINFLIPS",
+      "accepted": true
+    },
+    "1167082527": {
+      "date": "2025-06-18",
+      "problem": "SALE",
+      "accepted": true
+    },
+    "1167047211": {
+      "date": "2025-06-18",
+      "problem": "SINGLEUSE",
+      "accepted": true
+    },
+    "1166926893": {
+      "date": "2025-06-18",
+      "problem": "REACHFAST",
+      "accepted": true
+    },
+    "1166885793": {
+      "date": "2025-06-18",
+      "problem": "CHN15A",
+      "accepted": true
+    },
+    "1166883702": {
+      "date": "2025-06-18",
+      "problem": "CHOPRT",
+      "accepted": true
+    },
+    "1166883355": {
+      "date": "2025-06-18",
+      "problem": "T20MCH",
+      "accepted": true
+    },
+    "1166881782": {
+      "date": "2025-06-18",
+      "problem": "CHEAT",
+      "accepted": true
+    },
+    "1166877279": {
+      "date": "2025-06-18",
+      "problem": "CHEAT",
+      "accepted": true
+    },
+    "1166877008": {
+      "date": "2025-06-18",
+      "problem": "CHEAT",
+      "accepted": false
+    },
+    "1166875762": {
+      "date": "2025-06-18",
+      "problem": "FLOW018",
+      "accepted": true
+    },
+    "1166875262": {
+      "date": "2025-06-18",
+      "problem": "FLOW018",
+      "accepted": false
+    },
+    "1166874191": {
+      "date": "2025-06-18",
+      "problem": "PRESENTS",
+      "accepted": true
+    },
+    "1166873505": {
+      "date": "2025-06-18",
+      "problem": "PRESENTS",
+      "accepted": false
+    },
+    "1166873473": {
+      "date": "2025-06-18",
+      "problem": "PRESENTS",
+      "accepted": false
+    },
+    "1166861742": {
+      "date": "2025-06-18",
+      "problem": "PRESENTS",
+      "accepted": false
+    },
+    "1166840746": {
+      "date": "2025-06-18",
+      "problem": "MOZZ",
+      "accepted": true
+    },
+    "1166839707": {
+      "date": "2025-06-18",
+      "problem": "CHEFRACES",
+      "accepted": true
+    },
+    "1166839277": {
+      "date": "2025-06-18",
+      "problem": "CHEFRACES",
+      "accepted": false
+    },
+    "1166762826": {
+      "date": "2025-06-18",
+      "problem": "CHEFRACES",
+      "accepted": false
+    },
+    "1166758009": {
+      "date": "2025-06-17",
+      "problem": "BUILDINGRACE",
+      "accepted": true
+    },
+    "1166757845": {
+      "date": "2025-06-17",
+      "problem": "BUILDINGRACE",
+      "accepted": false
+    },
+    "1166757660": {
+      "date": "2025-06-17",
+      "problem": "BUILDINGRACE",
+      "accepted": false
+    },
+    "1166757574": {
+      "date": "2025-06-17",
+      "problem": "BUILDINGRACE",
+      "accepted": false
+    },
+    "1166757412": {
+      "date": "2025-06-17",
+      "problem": "BUILDINGRACE",
+      "accepted": false
+    },
+    "1166754443": {
+      "date": "2025-06-17",
+      "problem": "BUILDINGRACE",
+      "accepted": false
+    },
+    "1166749500": {
+      "date": "2025-06-17",
+      "problem": "FIZZBUZZ2303",
+      "accepted": true
+    },
+    "1166747010": {
+      "date": "2025-06-17",
+      "problem": "POLYBAGS",
+      "accepted": true
+    },
+    "1166746441": {
+      "date": "2025-06-17",
+      "problem": "CYCLICQD",
+      "accepted": true
+    },
+    "1166745465": {
+      "date": "2025-06-17",
+      "problem": "PASSORFAIL",
+      "accepted": true
+    },
+    "1166744342": {
+      "date": "2025-06-17",
+      "problem": "FLOW017",
+      "accepted": true
+    },
+    "1166743083": {
+      "date": "2025-06-17",
+      "problem": "AORB",
+      "accepted": true
+    },
+    "1166741080": {
+      "date": "2025-06-17",
+      "problem": "DECINC",
+      "accepted": true
+    },
+    "1166740208": {
+      "date": "2025-06-17",
+      "problem": "CRICUP",
+      "accepted": true
+    },
+    "1166740071": {
+      "date": "2025-06-17",
+      "problem": "CRICUP",
+      "accepted": false
+    },
+    "1166740006": {
+      "date": "2025-06-17",
+      "problem": "CRICUP",
+      "accepted": false
+    },
+    "1166738768": {
+      "date": "2025-06-17",
+      "problem": "SELFDEF",
+      "accepted": true
+    },
+    "1166720766": {
+      "date": "2025-06-17",
+      "problem": "SPCP2",
+      "accepted": true
+    },
+    "1166719417": {
+      "date": "2025-06-17",
+      "problem": "SPCP2",
+      "accepted": false
+    },
+    "1166718308": {
+      "date": "2025-06-17",
+      "problem": "SPCP2",
+      "accepted": false
+    },
+    "1166715533": {
+      "date": "2025-06-17",
+      "problem": "MINCOINS",
+      "accepted": true
+    },
+    "1166713294": {
+      "date": "2025-06-17",
+      "problem": "CHEFEREN",
+      "accepted": true
+    },
+    "1166663718": {
+      "date": "2025-06-17",
+      "problem": "CHEFAPPS",
+      "accepted": false
+    },
+    "1166656289": {
+      "date": "2025-06-17",
+      "problem": "CHEFAPPS",
+      "accepted": false
+    },
+    "1166636844": {
+      "date": "2025-06-17",
+      "problem": "WGHTS",
+      "accepted": true
+    },
+    "1166273497": {
+      "date": "2025-06-15",
+      "problem": "WTRMIXING",
+      "accepted": true
+    },
+    "1166273443": {
+      "date": "2025-06-15",
+      "problem": "WTRMIXING",
+      "accepted": false
+    },
+    "1166273018": {
+      "date": "2025-06-15",
+      "problem": "WTRMIXING",
+      "accepted": false
+    },
+    "1166258974": {
+      "date": "2025-06-15",
+      "problem": "MYSERVE",
+      "accepted": true
+    },
+    "1166258533": {
+      "date": "2025-06-15",
+      "problem": "MYSERVE",
+      "accepted": true
+    },
+    "1166258240": {
+      "date": "2025-06-15",
+      "problem": "MYSERVE",
+      "accepted": false
+    },
+    "1166258155": {
+      "date": "2025-06-15",
+      "problem": "MYSERVE",
+      "accepted": false
+    },
+    "1166257829": {
+      "date": "2025-06-15",
+      "problem": "MYSERVE",
+      "accepted": false
+    },
+    "1166255215": {
+      "date": "2025-06-15",
+      "problem": "VALENTINE",
+      "accepted": true
+    },
+    "1166251742": {
+      "date": "2025-06-15",
+      "problem": "WATERFILLING",
+      "accepted": true
+    },
+    "1166087854": {
+      "date": "2025-06-14",
+      "problem": "CHESSDIST",
+      "accepted": true
+    },
+    "1166085768": {
+      "date": "2025-06-14",
+      "problem": "XJUMP",
+      "accepted": true
+    },
+    "1166081869": {
+      "date": "2025-06-14",
+      "problem": "BLACKJACK",
+      "accepted": true
+    },
+    "1165991494": {
+      "date": "2025-06-14",
+      "problem": "LASTLEVELS",
+      "accepted": true
+    },
+    "1165987946": {
+      "date": "2025-06-14",
+      "problem": "FSQRT",
+      "accepted": true
+    },
+    "1165987460": {
+      "date": "2025-06-14",
+      "problem": "CANDYDIST",
+      "accepted": true
+    },
+    "1165986715": {
+      "date": "2025-06-14",
+      "problem": "CANDYDIST",
+      "accepted": true
+    },
+    "1165974516": {
+      "date": "2025-06-13",
+      "problem": "CHEFBOTTLE",
+      "accepted": true
+    },
+    "1165961035": {
+      "date": "2025-06-13",
+      "problem": "C_RATING",
+      "accepted": true
+    },
+    "1165960668": {
+      "date": "2025-06-13",
+      "problem": "C_RATING",
+      "accepted": false
+    },
+    "1165960410": {
+      "date": "2025-06-13",
+      "problem": "C_RATING",
+      "accepted": false
+    },
+    "1165956582": {
+      "date": "2025-06-13",
+      "problem": "BULLET",
+      "accepted": true
+    },
+    "1165950246": {
+      "date": "2025-06-13",
+      "problem": "TRANSFORM",
+      "accepted": true
+    },
+    "1165931786": {
+      "date": "2025-06-13",
+      "problem": "FCTRL2",
+      "accepted": false
+    },
+    "1165931610": {
+      "date": "2025-06-13",
+      "problem": "FCTRL2",
+      "accepted": false
+    },
+    "1165931369": {
+      "date": "2025-06-13",
+      "problem": "FCTRL2",
+      "accepted": false
+    },
+    "1165913079": {
+      "date": "2025-06-13",
+      "problem": "BATH",
+      "accepted": true
+    },
+    "1165912547": {
+      "date": "2025-06-13",
+      "problem": "FLIPCARDS",
+      "accepted": false
+    },
+    "1165911930": {
+      "date": "2025-06-13",
+      "problem": "FLIPCARDS",
+      "accepted": false
+    },
+    "1165904962": {
+      "date": "2025-06-13",
+      "problem": "FLIPCARDS",
+      "accepted": false
+    },
+    "1165902487": {
+      "date": "2025-06-13",
+      "problem": "POLTHIEF",
+      "accepted": true
+    },
+    "1165902048": {
+      "date": "2025-06-13",
+      "problem": "MOVIE2X",
+      "accepted": true
+    },
+    "1165901429": {
+      "date": "2025-06-13",
+      "problem": "MAXTASTE",
+      "accepted": true
+    },
+    "1165900840": {
+      "date": "2025-06-13",
+      "problem": "DISCUS",
+      "accepted": true
+    },
+    "1165900772": {
+      "date": "2025-06-13",
+      "problem": "DISCUS",
+      "accepted": true
+    },
+    "1165900143": {
+      "date": "2025-06-13",
+      "problem": "SEATNUMBER",
+      "accepted": true
+    },
+    "1165899476": {
+      "date": "2025-06-13",
+      "problem": "SEATNUMBER",
+      "accepted": false
+    },
+    "1165897595": {
+      "date": "2025-06-13",
+      "problem": "JENGA",
+      "accepted": false
+    },
+    "1165896700": {
+      "date": "2025-06-13",
+      "problem": "CHEFSCORE",
+      "accepted": true
+    },
+    "1165883323": {
+      "date": "2025-06-13",
+      "problem": "MINCARS",
+      "accepted": true
+    },
+    "1165876977": {
+      "date": "2025-06-13",
+      "problem": "ELECTN",
+      "accepted": true
+    },
+    "1165876524": {
+      "date": "2025-06-13",
+      "problem": "ELECTN",
+      "accepted": false
+    },
+    "1165872652": {
+      "date": "2025-06-13",
+      "problem": "QUALIFY",
+      "accepted": true
+    },
+    "1165871692": {
+      "date": "2025-06-13",
+      "problem": "QUALIFY",
+      "accepted": false
+    },
+    "1165871214": {
+      "date": "2025-06-13",
+      "problem": "NIBBLE",
+      "accepted": true
+    },
+    "1165871006": {
+      "date": "2025-06-13",
+      "problem": "NIBBLE",
+      "accepted": true
+    },
+    "1165870891": {
+      "date": "2025-06-13",
+      "problem": "SST",
+      "accepted": true
+    },
+    "1165869239": {
+      "date": "2025-06-13",
+      "problem": "SST",
+      "accepted": true
+    },
+    "1165865260": {
+      "date": "2025-06-13",
+      "problem": "NEARESTEXIT",
+      "accepted": true
+    },
+    "1165863074": {
+      "date": "2025-06-13",
+      "problem": "ACTEMP",
+      "accepted": true
+    },
+    "1165862381": {
+      "date": "2025-06-13",
+      "problem": "ACTEMP",
+      "accepted": true
+    },
+    "1165805620": {
+      "date": "2025-06-13",
+      "problem": "TODOLIST",
+      "accepted": true
+    },
+    "1165801084": {
+      "date": "2025-06-13",
+      "problem": "MONOPOLY2",
+      "accepted": true
+    },
+    "1165787422": {
+      "date": "2025-06-12",
+      "problem": "THREETOPICS",
+      "accepted": true
+    },
+    "1165786955": {
+      "date": "2025-06-12",
+      "problem": "THREETOPICS",
+      "accepted": false
+    },
+    "1165786350": {
+      "date": "2025-06-12",
+      "problem": "THREETOPICS",
+      "accepted": false
+    },
+    "1165786305": {
+      "date": "2025-06-12",
+      "problem": "THREETOPICS",
+      "accepted": false
+    },
+    "1165785650": {
+      "date": "2025-06-12",
+      "problem": "THREETOPICS",
+      "accepted": false
+    },
+    "1165766887": {
+      "date": "2025-06-12",
+      "problem": "TRAVELFAST",
+      "accepted": true
+    },
+    "1165766789": {
+      "date": "2025-06-12",
+      "problem": "TRAVELFAST",
+      "accepted": false
+    },
+    "1165761424": {
+      "date": "2025-06-12",
+      "problem": "CHEFCAND",
+      "accepted": false
+    },
+    "1165200968": {
+      "date": "2025-06-10",
+      "problem": "TLG",
+      "accepted": true
+    },
+    "1165176415": {
+      "date": "2025-06-10",
+      "problem": "TLG",
+      "accepted": false
+    },
+    "1165176237": {
+      "date": "2025-06-10",
+      "problem": "TLG",
+      "accepted": false
+    },
+    "1165176191": {
+      "date": "2025-06-10",
+      "problem": "TLG",
+      "accepted": false
+    },
+    "1165175931": {
+      "date": "2025-06-10",
+      "problem": "TLG",
+      "accepted": false
+    },
+    "1165174429": {
+      "date": "2025-06-10",
+      "problem": "TLG",
+      "accepted": false
+    },
+    "1165137868": {
+      "date": "2025-06-10",
+      "problem": "TLG",
+      "accepted": false
+    },
+    "1165137698": {
+      "date": "2025-06-10",
+      "problem": "TLG",
+      "accepted": false
+    },
+    "1165134388": {
+      "date": "2025-06-10",
+      "problem": "DICEGAME2",
+      "accepted": true
+    },
+    "1165094567": {
+      "date": "2025-06-09",
+      "problem": "CHEFGAMES",
+      "accepted": true
+    },
+    "1165086957": {
+      "date": "2025-06-09",
+      "problem": "CREDCOINS",
+      "accepted": true
+    },
+    "1165082785": {
+      "date": "2025-06-09",
+      "problem": "AMR15A",
+      "accepted": true
+    },
+    "1165081383": {
+      "date": "2025-06-09",
+      "problem": "AMR15A",
+      "accepted": false
+    },
+    "1165074237": {
+      "date": "2025-06-09",
+      "problem": "OFFICE",
+      "accepted": true
+    },
+    "1165074212": {
+      "date": "2025-06-09",
+      "problem": "OFFICE",
+      "accepted": true
+    },
+    "1165073528": {
+      "date": "2025-06-09",
+      "problem": "EXAMCHEF",
+      "accepted": true
+    },
+    "1165071647": {
+      "date": "2025-06-09",
+      "problem": "JASSIGNMENTS",
+      "accepted": true
+    },
+    "1165069666": {
+      "date": "2025-06-09",
+      "problem": "SUBSCRIBE_",
+      "accepted": true
+    },
+    "1165068197": {
+      "date": "2025-06-09",
+      "problem": "SUBSCRIBE_",
+      "accepted": false
+    },
+    "1165067812": {
+      "date": "2025-06-09",
+      "problem": "SUBSCRIBE_",
+      "accepted": false
+    },
+    "1165065429": {
+      "date": "2025-06-09",
+      "problem": "AVGPROBLEM",
+      "accepted": true
+    },
+    "1165064882": {
+      "date": "2025-06-09",
+      "problem": "AVGPROBLEM",
+      "accepted": false
+    },
+    "1165063469": {
+      "date": "2025-06-09",
+      "problem": "AVGPROBLEM",
+      "accepted": false
+    }
+  },
+  "problemRatings": {
+    "AABBCCDD": 972,
+    "ACMDT": 1286,
+    "ADC": 1682,
+    "ALRMALRT": 1311,
+    "ALTERNATEDIV": 1483,
+    "APPROX2": 1471,
+    "BROKENKEYS": 1280,
+    "CAKEQUEUE": 1194,
+    "CARDREINS": 1762,
+    "CHCOINSG": 1442,
+    "CHEFDINE": 1438,
+    "CHEFFED": 1477,
+    "CHEFODD": 1486,
+    "CO92SUBW": 1493,
+    "COPYCAT": 1714,
+    "DBDISC": 994,
+    "DOMSWAP": 1291,
+    "ERASEBLOCKS": 1563,
+    "EXMLF1": 684,
+    "EXPLOSIVES": 1594,
+    "EXUNPIZZA": 173,
+    "FALLPR": 1297,
+    "FLAGS": 1446,
+    "GCDDUEL": 1647,
+    "GCDSUBARRAYS": 1498,
+    "HOSTLAMPS": 869,
+    "LITUP": 1114,
+    "MAKEARRAYODD": 1445,
+    "MARBLECOLL": 1058,
+    "MEANDIFF": 1792,
+    "MEXGAME1": 1549,
+    "MGCSET": 1472,
+    "MINRECT": 1075,
+    "MKGPLNKS": 1467,
+    "MKSMT": 1587,
+    "MUSEUMTICKET": 704,
+    "N1VALUES": 1495,
+    "NO25PLS": 697,
+    "NO4S": 993,
+    "ONOZ": 1482,
+    "P1BAR": 206,
+    "P2BAR": 657,
+    "P3BAR": 1096,
+    "P4BAR": 1398,
+    "P7BAR": 1628,
+    "PASSEXAMS": 480,
+    "RESELL": 903,
+    "RESETZ": 1495,
+    "ROT4": 1010,
+    "SEATING7": 913,
+    "SEPX": 1203,
+    "SETSK": 1474,
+    "SHOOTSTREAK": 651,
+    "SHOPS2": 798,
+    "SHUFFLEEZ": 1480,
+    "SMOKE": 1450,
+    "STAIRCASE7": 1211,
+    "STONEMOV": 1360,
+    "STREAK": 633,
+    "STRONGPWD": 976,
+    "SUMOFDIST": 1035,
+    "SUMTWOMAX": 1711,
+    "SUPSKIP": 1759,
+    "VEGETA": 1477,
+    "ACTEMP": 584,
+    "AMR15A": 720,
+    "AORB": 728,
+    "AVGARR": 1424,
+    "AVGPROBLEM": 500,
+    "BATH": 643,
+    "BIN_BAT": 786,
+    "BLACKJACK": 681,
+    "BUILDINGRACE": 739,
+    "BULLET": 650,
+    "CANDYDIST": 668,
+    "CHEAT": 763,
+    "CHEFBOTTLE": 662,
+    "CHEFEREN": 706,
+    "CHEFGAMES": 550,
+    "CHEFRACES": 745,
+    "CHEFSCORE": 610,
+    "CHESSDIST": 690,
+    "CHN15A": 970,
+    "CHOPRT": 520,
+    "CHRBUY": 564,
+    "CREDCOINS": 539,
+    "CRICUP": 716,
+    "CYCLICQD": 735,
+    "C_RATING": 651,
+    "DECINC": 520,
+    "DECREM": 1423,
+    "DICEGAME2": 789,
+    "DISCUS": 622,
+    "DPOLY": 793,
+    "ELECTN": 604,
+    "EXAMCHEF": 519,
+    "FIZZBUZZ2303": 739,
+    "FLOW017": 520,
+    "FLOW018": 700,
+    "FSQRT": 420,
+    "FUELCHK": 186,
+    "JASSIGNMENTS": 513,
+    "LASTLEVELS": 679,
+    "MAXTASTE": 627,
+    "MINCARS": 608,
+    "MINCOINS": 711,
+    "MINFLIPS": 781,
+    "MONOPOLY2": 578,
+    "MOVIE2X": 628,
+    "MOZZ": 752,
+    "MYSERVE": 691,
+    "NEARESTEXIT": 585,
+    "NIBBLE": 593,
+    "OFFICE": 532,
+    "P1209": 172,
+    "P2209": 628,
+    "P3209": 1039,
+    "PASSORFAIL": 730,
+    "PERMXORITY": 1437,
+    "PLAYFIT": 1419,
+    "PLPROCESS": 1425,
+    "PMA": 1412,
+    "POLTHIEF": 639,
+    "POLYBAGS": 738,
+    "PRB01": 850,
+    "PRESENTS": 757,
+    "QUALIFY": 594,
+    "REACHFAST": 777,
+    "RECENTCONT": 793,
+    "REMELEM": 1415,
+    "REMOVECARDS": 1039,
+    "SALE": 778,
+    "SEATNUMBER": 613,
+    "SELFDEF": 716,
+    "SINGLEUSE": 777,
+    "SPCP2": 712,
+    "SST": 592,
+    "STRAME": 1413,
+    "SUBSCRIBE_": 504,
+    "T20MCH": 769,
+    "THREETOPICS": 573,
+    "TLG": 1190,
+    "TODOLIST": 580,
+    "TRANSFORM": 649,
+    "TRAVELFAST": 571,
+    "UNQEQ": 1431,
+    "VALENTINE": 691,
+    "WATERCOOLER2": 798,
+    "WATERFILLING": 541,
+    "WGHTS": 697,
+    "WOLFDOWN": 1022,
+    "WTRMIXING": 694,
+    "XJUMP": 686
+  },
+  "nextBackfillPage": 51,
+  "backfillDone": true
+}
