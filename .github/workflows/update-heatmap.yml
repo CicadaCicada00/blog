@@ -1,0 +1,40 @@
+name: Update CP Heatmap
+
+on:
+  schedule:
+    # Runs daily at 18:30 UTC (00:00 IST)
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-heatmap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch Codeforces & CodeChef activity
+        run: python update_heatmap.py
+
+      - name: Commit and deploy if updated
+        run: |
+          if git diff --quiet heatmap-data.js; then
+            echo "No heatmap changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add heatmap-data.js
+          git commit -m "chore: update CP heatmap data"
+          git push origin main
+          git push origin main:gh-pages

@@ -211,3 +211,238 @@ footer {
     font-weight: 800;
     text-decoration: underline;
 }
+
+
+/* --- CP Heatmap (Minimal Bauhaus Theme) --- */
+.cp-heatmap {
+    margin-bottom: 36px;
+}
+
+.cp-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+}
+
+.cp-head h2 {
+    margin: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.cp-profiles {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.cp-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--bg);
+    border: 2px solid var(--ink);
+    box-shadow: 2px 2px 0 var(--ink);
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.cp-badge:hover {
+    transform: translate(1px, 1px);
+    box-shadow: 1px 1px 0 var(--ink);
+    color: var(--ink);
+}
+
+.cp-badge-cf {
+    border-left: 5px solid var(--blue);
+}
+
+.cp-badge-cc {
+    border-left: 5px solid var(--yellow);
+}
+
+.cp-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.cp-tabs {
+    display: flex;
+    gap: 6px;
+}
+
+.cp-tab {
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding: 5px 11px;
+    background: #fff;
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    box-shadow: 2px 2px 0 var(--ink);
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.1s, background 0.1s;
+}
+
+.cp-tab:hover {
+    background: var(--bg);
+}
+
+.cp-tab.active {
+    background: var(--ink);
+    color: #fff;
+    transform: translate(1px, 1px);
+    box-shadow: 1px 1px 0 var(--ink);
+}
+
+.cp-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 13px;
+    color: #444;
+}
+
+.cp-stats strong {
+    color: var(--ink);
+    font-weight: 800;
+}
+
+.cp-scroll {
+    overflow-x: auto;
+    padding: 4px 0 6px;
+}
+
+.cp-cal {
+    display: inline-block;
+    min-width: 100%;
+}
+
+.cp-months {
+    display: grid;
+    grid-template-columns: repeat(53, 10px);
+    gap: 3px;
+    padding-left: 30px;
+    margin-bottom: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #555;
+    line-height: 1.2;
+}
+
+.cp-grid-wrap {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.cp-days {
+    display: grid;
+    grid-template-rows: repeat(7, 10px);
+    gap: 3px;
+    width: 24px;
+    flex-shrink: 0;
+    font-size: 10px;
+    font-weight: 600;
+    color: #666;
+    line-height: 10px;
+}
+
+.cp-weeks {
+    display: flex;
+    gap: 3px;
+}
+
+.cp-col {
+    display: grid;
+    grid-template-rows: repeat(7, 10px);
+    gap: 3px;
+}
+
+.cp-cell {
+    display: block;
+    width: 10px;
+    height: 10px;
+    box-sizing: border-box;
+    border: 1px solid rgba(18, 18, 18, 0.12);
+}
+
+.cp-cell.cp-empty {
+    background: transparent;
+    border-color: transparent;
+}
+
+.cp-cell[data-tip] {
+    cursor: pointer;
+}
+
+.cp-cell[data-tip]:hover {
+    border-color: var(--ink);
+}
+
+/* Color ramps per mode */
+.cp-l0 { background: #ebebeb; }
+
+.cp-theme-all .cp-l1 { background: #fde68a; }
+.cp-theme-all .cp-l2 { background: #f0c020; }
+.cp-theme-all .cp-l3 { background: #e86220; }
+.cp-theme-all .cp-l4 { background: #d02020; }
+
+.cp-theme-cf .cp-l1 { background: #dbeafe; }
+.cp-theme-cf .cp-l2 { background: #93c5fd; }
+.cp-theme-cf .cp-l3 { background: #2563eb; }
+.cp-theme-cf .cp-l4 { background: #1040c0; }
+
+.cp-theme-cc .cp-l1 { background: #fef08a; }
+.cp-theme-cc .cp-l2 { background: #f0c020; }
+.cp-theme-cc .cp-l3 { background: #d97706; }
+.cp-theme-cc .cp-l4 { background: #92400e; }
+
+.cp-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+    font-size: 11px;
+    color: #666;
+}
+
+.cp-legend {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.cp-legend span:first-child { margin-right: 3px; }
+.cp-legend span:last-child { margin-left: 3px; }
+
+.cp-tooltip {
+    position: absolute;
+    z-index: 999;
+    pointer-events: none;
+    padding: 5px 9px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+    background: var(--ink);
+    border: 2px solid var(--ink);
+    box-shadow: 2px 2px 0 var(--yellow);
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.1s;
+}
